@@ -14,6 +14,8 @@
   <img src="https://img.shields.io/github/last-commit/nikitaa679/60-days-challenge?style=flat-square&label=last%20update" alt="Last update" />
 </p>
 
+> 🤝 **Duo run.** I'm doing this challenge alongside [@Rugved3012](https://github.com/Rugved3012). We follow the same 60-day plan and each build every project on our own. Compare notes: [Rugved's log →](https://github.com/Rugved3012/60-days-of-ml)
+
 The plan starts with NumPy and pandas, then works up through statistics, classic ML, model evaluation, unsupervised learning, neural networks built from scratch, PyTorch and small applied projects.
 
 Each day lives in its own folder under [`days/`](days) and contains:
